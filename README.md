@@ -27,7 +27,7 @@
 
 ## About
 
-I'm a Ph.D. candidate at **KAIST**, closing a long arc through robotics, reinforcement learning, and foundation-model efficiency. My day splits three ways:
+I did my Ph.D. at **KAIST**, closing a long arc through robotics, reinforcement learning, and foundation-model efficiency. My day splits three ways:
 
 - **Research.** Publishing with a thesis that actually fits on one line: *representations teach more than rewards, adaptive rank beats fixed rank, and custom ASR beats a big generic model when the phoneme distribution shifts far enough.*
 - **Industry partnerships.** Collaborations where the ML has to survive a semiconductor engineer reading the plots, or a doctor reading the confusion matrix.
