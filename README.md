@@ -32,7 +32,7 @@ Compresses language models by grouping similar layers, even when they are far ap
 **[The GRPO Tax is Smaller Than You Think](https://openreview.net/forum?id=e0UVcimXdK)** · TMLR 2026 · [Code](https://github.com/Usama1002/GRPO-Capability-Tax)<br>
 Tracks which abilities a language model keeps while it is trained to reason.
 
-**[Latent Representations for High-Speed Signals](https://doi.org/10.1109/TCAD.2026.3749381)** · IEEE TCAD 2026 · [Code](https://github.com/Usama1002/learning-latent-representations)<br>
+**[Latent Representations for High-Speed Signals](https://doi.org/10.1109/TCAD.2026.3749381)** · IEEE TCAD 2026<br>
 Detects anomalies in DRAM signals and improves signal integrity.
 
 **[Evidential Multimodal Transformers](https://doi.org/10.1109/TAFFC.2026.3742820)** · IEEE Transactions on Affective Computing 2026 · [arXiv](https://arxiv.org/abs/2610.13013)<br>
