@@ -26,10 +26,17 @@ I work on speech recognition and voice AI for Korean speakers with dysarthria, a
 
 ### Selected work
 
-| Paper | Venue | Links |
-|:--|:--|:--|
-| **Graph-Guided Layer Fusion**<br>Compresses language models by grouping similar layers, even when they are far apart. | NeurIPS&nbsp;2026 | [Project](https://usama1002.github.io/fcm/)&nbsp;·&nbsp;[Code](https://github.com/Usama1002/fcm-layer-fusion) |
-| **The GRPO Tax is Smaller Than You Think**<br>Tracks which abilities a language model keeps while it is trained to reason. | TMLR&nbsp;2026 | [Paper](https://openreview.net/forum?id=e0UVcimXdK)&nbsp;·&nbsp;[Code](https://github.com/Usama1002/GRPO-Capability-Tax) |
-| **Latent Representations for High-Speed Signals**<br>Detects anomalies in DRAM signals and improves signal integrity. | IEEE&nbsp;TCAD&nbsp;2026 | [Paper](https://doi.org/10.1109/TCAD.2026.3749381)&nbsp;·&nbsp;[Code](https://github.com/Usama1002/learning-latent-representations) |
-| **Evidential Multimodal Transformers**<br>Recognizes emotion from several signals and accounts for the uncertainty in each. | IEEE&nbsp;TAFFC&nbsp;2026 | [Paper](https://doi.org/10.1109/TAFFC.2026.3742820)&nbsp;·&nbsp;[arXiv](https://arxiv.org/abs/2610.13013) |
-| **ARD-LoRA**<br>Adapts the rank of LoRA adapters during fine-tuning instead of fixing it in advance. | IEEE&nbsp;TAI&nbsp;2025 | [Paper](https://doi.org/10.1109/TAI.2025.3605569) |
+**[Graph-Guided Layer Fusion](https://usama1002.github.io/fcm/)** · NeurIPS 2026 · [Code](https://github.com/Usama1002/fcm-layer-fusion)<br>
+Compresses language models by grouping similar layers, even when they are far apart.
+
+**[The GRPO Tax is Smaller Than You Think](https://openreview.net/forum?id=e0UVcimXdK)** · TMLR 2026 · [Code](https://github.com/Usama1002/GRPO-Capability-Tax)<br>
+Tracks which abilities a language model keeps while it is trained to reason.
+
+**[Latent Representations for High-Speed Signals](https://doi.org/10.1109/TCAD.2026.3749381)** · IEEE TCAD 2026 · [Code](https://github.com/Usama1002/learning-latent-representations)<br>
+Detects anomalies in DRAM signals and improves signal integrity.
+
+**[Evidential Multimodal Transformers](https://doi.org/10.1109/TAFFC.2026.3742820)** · IEEE Transactions on Affective Computing 2026 · [arXiv](https://arxiv.org/abs/2610.13013)<br>
+Recognizes emotion from several signals and accounts for the uncertainty in each.
+
+**[ARD-LoRA](https://doi.org/10.1109/TAI.2025.3605569)** · IEEE Transactions on Artificial Intelligence 2025<br>
+Adapts the rank of LoRA adapters during fine-tuning instead of fixing it in advance.
